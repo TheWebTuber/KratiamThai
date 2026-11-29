@@ -1,0 +1,569 @@
+[
+  {
+    "id": "starters",
+    "nl": "Voorgerechten",
+    "en": "Starters",
+    "items": [
+      {
+        "number": "1",
+        "name": "Tahoe Tod",
+        "price_eur": 7,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "2",
+        "name": "Tod Man Pla · 3 stuks",
+        "price_eur": 9.75,
+        "description_nl": "Thaise viskoekjes.",
+        "description_en": "Thai fish cakes."
+      },
+      {
+        "number": "3",
+        "name": "Poh Pia Tod (Mini Vega) · 9 stuks",
+        "price_eur": 7.15,
+        "description_nl": "Krokante vegetarische mini-loempia’s.",
+        "description_en": "Crisp vegetarian mini spring rolls."
+      },
+      {
+        "number": "4",
+        "name": "Kieuw Tod · 4 stuks",
+        "price_eur": 8.95,
+        "description_nl": "Gebakken pangsit met kip en garnaal.",
+        "description_en": "Fried wontons with chicken and prawns."
+      },
+      {
+        "number": "5",
+        "name": "Kiew Kung Tod · 3 stuks",
+        "price_eur": 9.95,
+        "description_nl": "Pangsit met kip en garnalen.",
+        "description_en": "Chicken and prawn wontons."
+      },
+      {
+        "number": "6",
+        "name": "Kratiam Fancy",
+        "price_eur": 13.5,
+        "description_nl": "Een selectie voorgerechten.",
+        "description_en": "A selection of starters."
+      }
+    ]
+  },
+  {
+    "id": "soups",
+    "nl": "Soepen",
+    "en": "Soups",
+    "items": [
+      {
+        "number": "7",
+        "name": "Tom Kha Kai",
+        "price_eur": 8.99,
+        "description_nl": "Kokossoep met kip.",
+        "description_en": "Coconut soup with chicken."
+      },
+      {
+        "number": "8",
+        "name": "Tom Kha Kung",
+        "price_eur": 9.99,
+        "description_nl": "Pittige kokossoep met garnalen.",
+        "description_en": "Spicy coconut soup with prawns."
+      },
+      {
+        "number": "9",
+        "name": "Tom Yam Kai",
+        "price_eur": 8.65,
+        "description_nl": "Kip, limoen en pit.",
+        "description_en": "Hot and sour chicken soup."
+      },
+      {
+        "number": "10",
+        "name": "Tom Yam Kung",
+        "price_eur": 9.5,
+        "description_nl": "Garnalen in een frisse, pittige limoensoep.",
+        "description_en": "Hot and sour prawn soup."
+      },
+      {
+        "number": "11",
+        "name": "Wan Tan Soep",
+        "price_eur": 9,
+        "description_nl": "Groenten en kipwontons.",
+        "description_en": "Vegetables and chicken wontons."
+      },
+      {
+        "number": "12",
+        "name": "Tom Yam Jee (tahoe)",
+        "price_eur": 7.15,
+        "description_nl": "Pittige limoensoep met tahoe.",
+        "description_en": "Spicy lime soup with tofu."
+      },
+      {
+        "number": "13",
+        "name": "Tom Kha Jee (tahoe)",
+        "price_eur": 8.25,
+        "description_nl": "Kokossoep met tahoe.",
+        "description_en": "Coconut soup with tofu."
+      }
+    ]
+  },
+  {
+    "id": "salads",
+    "nl": "Salades",
+    "en": "Salads",
+    "items": [
+      {
+        "number": "14",
+        "name": "Som Tam 🌶",
+        "price_eur": 16,
+        "description_nl": "Pittige papayasalade.",
+        "description_en": "Spicy papaya salad."
+      },
+      {
+        "number": "15",
+        "name": "Yam Neua Yaang 🌶🌶",
+        "price_eur": 20.5,
+        "description_nl": "Gegrild rundvlees, tomaat en komkommer.",
+        "description_en": "Grilled beef, tomato and cucumber."
+      },
+      {
+        "number": "16",
+        "name": "Lap Kai 🌶",
+        "price_eur": 16.5,
+        "description_nl": "Kipgehakt, munt en rode ui; zonder rijst.",
+        "description_en": "Minced chicken, mint and red onion; no rice."
+      }
+    ]
+  },
+  {
+    "id": "mains",
+    "nl": "Hoofdgerechten",
+    "en": "Main dishes",
+    "items": [
+      {
+        "number": "17",
+        "name": "Prieuw Waan",
+        "price_eur": null,
+        "description_nl": "Zoetzuur met ananas, tomaat, komkommer, paprika en bosui.",
+        "description_en": "Sweet and sour with pineapple, tomato, cucumber, peppers and spring onion."
+      },
+      {
+        "number": "18",
+        "name": "Med Ma Muang",
+        "price_eur": null,
+        "description_nl": "Cashewnoten, peultjes, ui en paprika.",
+        "description_en": "Cashews, snow peas, onion and peppers."
+      },
+      {
+        "number": "19",
+        "name": "Kra Prouw 🌶🌶",
+        "price_eur": null,
+        "description_nl": "Basilicum, kouseband, ui en rode peper.",
+        "description_en": "Basil, long beans, onion and red chilli."
+      },
+      {
+        "number": "20",
+        "name": "Nam Man Hoi",
+        "price_eur": null,
+        "description_nl": "Oestersaus, broccoli, spitskool, peultjes en champignons.",
+        "description_en": "Oyster sauce, broccoli, cabbage, snow peas and mushrooms."
+      },
+      {
+        "number": "21",
+        "name": "Prik Thai Dam 🌶",
+        "price_eur": null,
+        "description_nl": "Zwarte peper, knoflook, paprika, ui en champignons.",
+        "description_en": "Black pepper, garlic, peppers, onion and mushrooms."
+      },
+      {
+        "number": "22",
+        "name": "Neua Naam Tok 🌶🌶",
+        "price_eur": 24.75,
+        "description_nl": "Noordoost-Thaise rundvleesbereiding met rode ui, culantro en munt.",
+        "description_en": "Northeastern Thai beef with red onion, culantro and mint."
+      },
+      {
+        "number": "23",
+        "name": "Pad Phed 🌶",
+        "price_eur": null,
+        "description_nl": "Rode currypasta, Thaise aubergine, kouseband, bamboe, limoenblad en basilicum.",
+        "description_en": "Red curry paste, Thai aubergine, long beans, bamboo shoots, lime leaf and basil."
+      },
+      {
+        "number": "24",
+        "name": "Prik Ging 🌶",
+        "price_eur": null,
+        "description_nl": "Currypasta, kouseband, limoenblad en zoete basilicum.",
+        "description_en": "Curry paste, long beans, lime leaf and sweet basil."
+      },
+      {
+        "number": "25",
+        "name": "Keang Kiew Waan 🌶🌶🌶",
+        "price_eur": null,
+        "description_nl": "Groene kokos-curry met Thaise aubergine, kouseband, bamboe en basilicum.",
+        "description_en": "Green coconut curry with Thai aubergine, long beans, bamboo shoots and basil."
+      },
+      {
+        "number": "26",
+        "name": "Panaeng curry 🌶",
+        "price_eur": null,
+        "description_nl": "Panaeng met kokosmelk, Thaise aubergine en broccoli.",
+        "description_en": "Panaeng with coconut milk, Thai aubergine and broccoli."
+      },
+      {
+        "number": "27",
+        "name": "Keang Massaman",
+        "price_eur": null,
+        "description_nl": "Massamancurry met kokosmelk, aardappel en witte ui.",
+        "description_en": "Massaman curry with coconut milk, potato and white onion."
+      },
+      {
+        "number": "28",
+        "name": "Keang Phed 🌶",
+        "price_eur": null,
+        "description_nl": "Rode kokos-curry met Thaise aubergine, kouseband, bamboe en basilicum.",
+        "description_en": "Red coconut curry with Thai aubergine, long beans, bamboo shoots and basil."
+      },
+      {
+        "number": "29",
+        "name": "Keang Phed Ped Yaang",
+        "price_eur": 25.5,
+        "description_nl": "Eendenfilet, rode curry, cherrytomaat, ananas, lychee en druiven.",
+        "description_en": "Duck fillet, red curry, cherry tomato, pineapple, lychee and grapes."
+      }
+    ]
+  },
+  {
+    "id": "rice",
+    "nl": "Gebakken rijst",
+    "en": "Fried rice",
+    "items": [
+      {
+        "number": "30",
+        "name": "Kao Pad Kai (kip)",
+        "price_eur": 19.99,
+        "description_nl": "Gebakken rijst met kip, broccoli, spitskool, sugar snaps en ei.",
+        "description_en": "Chicken fried rice with broccoli, cabbage, sugar snaps and egg."
+      },
+      {
+        "number": "31",
+        "name": "Kao Pad Kung (garnalen)",
+        "price_eur": 21.95,
+        "description_nl": "Gebakken rijst met garnalen, broccoli, spitskool, sugar snaps en ei.",
+        "description_en": "Prawn fried rice with broccoli, cabbage, sugar snaps and egg."
+      },
+      {
+        "number": "32",
+        "name": "Kao Pad Jee (tahoe)",
+        "price_eur": 17.5,
+        "description_nl": "Gebakken rijst met tahoe, broccoli, spitskool, sugar snaps en ei.",
+        "description_en": "Tofu fried rice with broccoli, cabbage, sugar snaps and egg."
+      }
+    ]
+  },
+  {
+    "id": "noodles",
+    "nl": "Gebakken noedels",
+    "en": "Fried noodles",
+    "items": [
+      {
+        "number": "33",
+        "name": "Pad Thai Kai (kip)",
+        "price_eur": 19.99,
+        "description_nl": "Kip, taugé, prei en ei.",
+        "description_en": "Chicken, bean sprouts, leek and egg."
+      },
+      {
+        "number": "34",
+        "name": "Pad Thai Kung (garnalen)",
+        "price_eur": 21.95,
+        "description_nl": "Garnalen, taugé, prei en ei.",
+        "description_en": "Prawns, bean sprouts, leek and egg."
+      },
+      {
+        "number": "35",
+        "name": "Pad Thai Jee (tahoe)",
+        "price_eur": 17.5,
+        "description_nl": "Tahoe, taugé, prei en ei.",
+        "description_en": "Tofu, bean sprouts, leek and egg."
+      }
+    ]
+  },
+  {
+    "id": "sides",
+    "nl": "Bijgerechten",
+    "en": "Sides",
+    "items": [
+      {
+        "number": "36",
+        "name": "Kao Pad",
+        "price_eur": 6.5,
+        "description_nl": "Gebakken rijst, groenten en ei.",
+        "description_en": "Fried rice with vegetables and egg."
+      },
+      {
+        "number": "",
+        "name": "Rijst / Rice",
+        "price_eur": 3,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "",
+        "name": "Cashewnoten",
+        "price_eur": 2.85,
+        "description_nl": "",
+        "description_en": "Cashews."
+      },
+      {
+        "number": "",
+        "name": "Prik Nam Pla 🌶",
+        "price_eur": 1,
+        "description_nl": "Vissaus met rode peper.",
+        "description_en": "Fish sauce with red chilli."
+      },
+      {
+        "number": "",
+        "name": "Khai Jeiw / Thai omelet",
+        "price_eur": 12,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "",
+        "name": "Khai Daow",
+        "price_eur": 5.5,
+        "description_nl": "Twee eieren.",
+        "description_en": "Two eggs."
+      }
+    ]
+  },
+  {
+    "id": "desserts",
+    "nl": "Desserts",
+    "en": "Desserts",
+    "items": [
+      {
+        "number": "",
+        "name": "Thai affogato",
+        "price_eur": 5.95,
+        "description_nl": "Zwarte Thaise thee met vanille-ijs.",
+        "description_en": "Black Thai tea with vanilla ice cream."
+      },
+      {
+        "number": "",
+        "name": "Vanilla ice",
+        "price_eur": 3.8,
+        "description_nl": "Twee bolletjes; niet voor afhaal.",
+        "description_en": "Two scoops; dine-in only."
+      },
+      {
+        "number": "",
+        "name": "Mango with sticky rice",
+        "price_eur": 10,
+        "description_nl": "Mango, kleefrijst en kokosmelk.",
+        "description_en": "Mango, sticky rice and coconut milk."
+      }
+    ]
+  },
+  {
+    "id": "coffee",
+    "nl": "Koffie & thee",
+    "en": "Coffee & tea",
+    "items": [
+      {
+        "number": "",
+        "name": "Koffie",
+        "price_eur": 3,
+        "description_nl": "",
+        "description_en": "Coffee."
+      },
+      {
+        "number": "",
+        "name": "Espresso",
+        "price_eur": 3,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "",
+        "name": "Dubbele espresso",
+        "price_eur": 4,
+        "description_nl": "",
+        "description_en": "Double espresso."
+      },
+      {
+        "number": "",
+        "name": "Cappu Koffie verkeerd",
+        "price_eur": 3.15,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "",
+        "name": "Thee",
+        "price_eur": 3,
+        "description_nl": "",
+        "description_en": "Tea."
+      },
+      {
+        "number": "",
+        "name": "Munt thee / Fresh mint tea",
+        "price_eur": 3,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "",
+        "name": "Gember thee / Ginger tea",
+        "price_eur": 3.25,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "",
+        "name": "Plat water",
+        "price_eur": 1.5,
+        "description_nl": "",
+        "description_en": "Still water."
+      },
+      {
+        "number": "",
+        "name": "Khao nieuw mamuang",
+        "price_eur": 10,
+        "description_nl": "",
+        "description_en": ""
+      }
+    ]
+  },
+  {
+    "id": "beer",
+    "nl": "Bier",
+    "en": "Beer",
+    "items": [
+      {
+        "number": "",
+        "name": "Singha Bier",
+        "price_eur": 4.99,
+        "description_nl": "Ook voor afhaal.",
+        "description_en": "Available for takeaway."
+      },
+      {
+        "number": "",
+        "name": "Hertog Jan",
+        "price_eur": 3.95,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "",
+        "name": "N/A Jupiler (fles/bottle)",
+        "price_eur": 3,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "",
+        "name": "Chang Bier",
+        "price_eur": 4.99,
+        "description_nl": "Ook voor afhaal.",
+        "description_en": "Available for takeaway."
+      }
+    ]
+  },
+  {
+    "id": "wine",
+    "nl": "Wijn",
+    "en": "Wine",
+    "items": [
+      {
+        "number": "",
+        "name": "Chadonnay · glas",
+        "price_eur": 5.1,
+        "description_nl": "",
+        "description_en": "Glass."
+      },
+      {
+        "number": "",
+        "name": "Chadonnay · fles",
+        "price_eur": 23.9,
+        "description_nl": "",
+        "description_en": "Bottle."
+      },
+      {
+        "number": "",
+        "name": "Pinot Grigio · glas",
+        "price_eur": 4.8,
+        "description_nl": "",
+        "description_en": "Glass."
+      },
+      {
+        "number": "",
+        "name": "Pinot Grigio · fles",
+        "price_eur": 22.5,
+        "description_nl": "",
+        "description_en": "Bottle."
+      },
+      {
+        "number": "",
+        "name": "Merlot · glas",
+        "price_eur": 4.8,
+        "description_nl": "",
+        "description_en": "Glass."
+      },
+      {
+        "number": "",
+        "name": "Merlot · fles",
+        "price_eur": 22.5,
+        "description_nl": "",
+        "description_en": "Bottle."
+      }
+    ]
+  },
+  {
+    "id": "soft",
+    "nl": "Frisdrank",
+    "en": "Soft drinks",
+    "items": [
+      {
+        "number": "",
+        "name": "Cola, Cola Zero, Fanta, classic, Sprite",
+        "price_eur": 3.15,
+        "description_nl": "Alleen Coke Zero voor afhaal.",
+        "description_en": "Only Coke Zero for takeaway."
+      },
+      {
+        "number": "",
+        "name": "Ice tea, tonic, bitter meloen",
+        "price_eur": 3.1,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "",
+        "name": "Spa rood / Spa blauw small",
+        "price_eur": 3,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "",
+        "name": "Ginger ale",
+        "price_eur": 3.1,
+        "description_nl": "",
+        "description_en": ""
+      },
+      {
+        "number": "",
+        "name": "Appelsap",
+        "price_eur": 3.1,
+        "description_nl": "",
+        "description_en": "Apple juice."
+      },
+      {
+        "number": "",
+        "name": "Spa rood / Spa blauw 75ML",
+        "price_eur": 7.1,
+        "description_nl": "",
+        "description_en": ""
+      }
+    ]
+  }
+]
